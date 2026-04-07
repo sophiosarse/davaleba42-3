@@ -1,0 +1,18 @@
+<%- include('partials/navbar') %>
+
+<h1>ჩემი პროექტები</h1>
+
+<ul>
+    <% projects.forEach(project => { %>
+        <li>
+            <strong><%= project.name %></strong> - <%= project.tech %>
+            <% if (project.completed) { %>
+                <span style="color: green;"> ✅ დასრულებული</span>
+            <% } else { %>
+                <span style="color: orange;"> ⏳ მიმდინარე</span>
+            <% } %>
+        </li>
+    <% }) %>
+</ul>
+
+<%- include('partials/footer') %>
